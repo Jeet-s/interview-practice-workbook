@@ -1,0 +1,139 @@
+[
+  {
+    "round": "preparation",
+    "title": "Preparation",
+    "minutes": 10,
+    "task": "Choose two responsibilities from the JD and write one example of your own work for each",
+    "clarify": [
+      "Role level and confirmed interview format"
+    ],
+    "probes": [
+      "Which two job responsibilities can you support with specific evidence?",
+      "Which interview details are recruiter-confirmed and which are assumptions?"
+    ],
+    "review": [
+      "Two concrete examples from work you owned",
+      "Unknown interview details listed as questions"
+    ]
+  },
+  {
+    "round": "coding",
+    "title": "Coding",
+    "minutes": 35,
+    "task": "Return the first occurrence of each event ID while preserving arrival order",
+    "clarify": [
+      "Language and expected input scale"
+    ],
+    "probes": [
+      "What counts as the same event ID?",
+      "Trace a duplicate separated by other values.",
+      "What changes when input is an unbounded stream?"
+    ],
+    "review": [
+      "Input contract clarified",
+      "Invariant explained and traced",
+      "Complexity assumptions stated",
+      "Empty, repeated and separated duplicate tests"
+    ]
+  },
+  {
+    "round": "system-design",
+    "title": "System design",
+    "minutes": 45,
+    "task": "Design an email and in-app notification service with user opt-out preferences",
+    "clarify": [
+      "Latency and delivery guarantees"
+    ],
+    "probes": [
+      "Estimate average and peak traffic separately.",
+      "Trace a crash after provider acceptance but before the sent record.",
+      "How do opt-outs propagate to queued work?"
+    ],
+    "review": [
+      "Capacity assumptions visible",
+      "Durable event flow explained",
+      "Uncertain provider outcomes handled honestly",
+      "Preference changes and recovery costs traced"
+    ]
+  },
+  {
+    "round": "frontend",
+    "title": "Frontend",
+    "minutes": 25,
+    "task": "Debug slow filtering with out-of-order search responses and lost keyboard focus",
+    "clarify": [
+      "Rendering performance and accessibility"
+    ],
+    "probes": [
+      "How would you measure rather than guess the bottleneck?",
+      "Trace an older response arriving after the latest query.",
+      "How does a keyboard user recover their focus?"
+    ],
+    "review": [
+      "Reproducible symptom and measured cause",
+      "Stale responses handled",
+      "Keyboard and focus recovery tested",
+      "Pagination and network failures considered"
+    ]
+  },
+  {
+    "round": "backend",
+    "title": "Backend",
+    "minutes": 30,
+    "task": "Design order creation for concurrent retries sharing an idempotency key",
+    "clarify": [
+      "API reliability and consistency"
+    ],
+    "probes": [
+      "Trace two replicas receiving the same key concurrently.",
+      "What invariant is enforced by the database?",
+      "How do you recover an uncertain external-payment outcome?"
+    ],
+    "review": [
+      "Idempotency scope and key documented",
+      "Database uniqueness invariant identified",
+      "External side effect handled",
+      "Reconciliation and retries explained"
+    ]
+  },
+  {
+    "round": "behavioral",
+    "title": "Behavioral",
+    "minutes": 20,
+    "task": "Describe a real disagreement over a technical direction",
+    "clarify": [
+      "Ownership and collaboration"
+    ],
+    "probes": [
+      "What was the other perspective?",
+      "Which action did you personally take?",
+      "What would have changed your mind?"
+    ],
+    "review": [
+      "Your role distinguished from team work",
+      "Other perspective represented fairly",
+      "True outcome with uncertainty disclosed",
+      "One specific lesson for next time"
+    ]
+  },
+  {
+    "round": "hr",
+    "title": "HR and recruiter",
+    "minutes": 15,
+    "task": "Give a 60-second introduction and explain why the role fits your next step",
+    "clarify": [
+      "Relevant scope and motivation"
+    ],
+    "probes": [
+      "Which part of the role matches work you actually did?",
+      "What do you need to learn about team expectations?",
+      "Which practical constraints should be discussed with the recruiter?"
+    ],
+    "review": [
+      "Clear 60-second introduction",
+      "Role-specific motivation",
+      "Honest scope and constraints",
+      "Useful questions for recruiter"
+    ]
+  }
+]
